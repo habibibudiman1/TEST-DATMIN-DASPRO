@@ -45,6 +45,7 @@ streamlit run app.py
 ```
 
 atau Buka Link ini
+https://seleksiasistenpraktikumdatmin.streamlit.app/
 
 ## Requirements
 
